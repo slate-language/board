@@ -18,6 +18,7 @@ github.com/slate-language/logger v0.2.0 sha256:1f74a0b14bffdced462d2bca74c1b8ef4
 github.com/slate-language/logger v0.2.1 sha256:2719f5feb6c2e0e3e97cee7b91f5ccea42f78177551bcbe1c8718dc5e7166ab2
 github.com/slate-language/mortar v0.10.1 sha256:f6356be6284b94ddecf7b466dca7d9e25e317f674ab43ecac4efa7173cbc605d
 github.com/slate-language/mortar v0.10.2 sha256:dc9761aed40769c40f88bf4b605e89c3cdf3d8e0b643190026e625c26610a0cf
+github.com/slate-language/mortar v0.10.3 sha256:909e95381a66abdd242e4afc094aa79b935f9f372af23d36db360918de057adc
 github.com/slate-language/mortar v0.2.0 sha256:5cdf7c6b15be453607aa4a7e987f2f50a9f58aee580f032671ab09d2a8c4b552
 github.com/slate-language/mortar v0.2.1 sha256:326f32e250634c39cbdb6b4763f9389080a056b6b25d4f1fcb3b49887b7725c4
 github.com/slate-language/mortar v0.3.2 sha256:230b1ebd11ef23ee3cae3e2a16525610aba68cb9a03f9160b28d3f13eacf60b1
